@@ -18,13 +18,13 @@
                 id: 1,
                 name: 'Staples Center',
                 city_id: 12,
-                state_id: 23,
+                state_id: 23
             },
             2: {
                 id: 2,
                 name: 'Oracle Arena',
                 city_id: 34,
-                state_id: 23,
+                state_id: 23
             },
         },
         teams: {
@@ -33,14 +33,14 @@
                 name: 'Los Angeles Lakers',
                 sport: 'Basketball',
                 city_id: 12,
-                state_id: 23,
+                state_id: 23
             },
             2: {
                 id: 2,
                 name: 'Golden State Warriors',
                 sport: 'Basketball'
                 city_id: 34,
-                state_id: 23,
+                state_id: 23
             }
         }
     }
