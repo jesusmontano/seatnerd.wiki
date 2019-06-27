@@ -1,4 +1,4 @@
-## Users
+## `users`
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 | `id`             | integer   | not null, primary_key     |
@@ -12,44 +12,44 @@
 * index on `email, unique: true`
 * index on `session_token, unique: true`
 
-## Events
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary_key |
-| `date`        | date      | not null, indexed     |
-| `team_id`     | integer   | not null, indexed     |
-| `city_id`     | integer   | not null, indexed     |
-| `state_id`    | integer   | not null, indexed     |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+## `events`
+| column name   | data type | details                            |
+|---------------|-----------|------------------------------------|
+| `id`          | integer   | not null, primary_key              |
+| `date`        | date      | not null, indexed                  |
+| `team_id`     | integer   | not null, indexed, foreign_key     |
+| `city_id`     | integer   | not null, indexed, foreign_key     |
+| `state_id`    | integer   | not null, indexed, foreign_key     |
+| `created_at`  | datetime  | not null                           |
+| `updated_at`  | datetime  | not null                           |
 * index on `date`
 * index on `team_id`
 * index on `city_id`
 * index on `state_id`
 
-## Venues
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary_key |
-| `name`        | string    | not null              |
-| `city_id`     | integer   | not null, indexed     |
-| `state_id`    | integer   | not null, indexed     |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+## `venues`
+| column name   | data type | details                            |
+|---------------|-----------|------------------------------------|
+| `id`          | integer   | not null, primary_key              | 
+| `name`        | string    | not null                           |
+| `city_id`     | integer   | not null, indexed, foreign_key     |
+| `state_id`    | integer   | not null, indexed, foreign_key     |
+| `created_at`  | datetime  | not null                           |
+| `updated_at`  | datetime  | not null                           |
 * index on `city_id`
 * index on `state_id`
 
-## Cities
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary_key |
-| `name`        | string    | not null              |
-| `state_id`    | integer   | not null, indexed     |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+## `cities`
+| column name   | data type | details                            |
+|---------------|-----------|------------------------------------|
+| `id`          | integer   | not null, primary_key              |
+| `name`        | string    | not null                           |
+| `state_id`    | integer   | not null, indexed, foreign_key     |
+| `created_at`  | datetime  | not null                           |
+| `updated_at`  | datetime  | not null                           |
 * index on `state_id`
 
-## States
+## `states`
 | column name   | data type | details               |
 |---------------|-----------|-----------------------|
 | `id`          | integer   | not null, primary_key |
@@ -57,28 +57,28 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-## Teams
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary_key |
-| `name`        | string    | not null              |
-| `sport`       | string    | not null              |
-| `city_id`     | integer   | not null, indexed     |
-| `state_id`    | integer   | not null, indexed     |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+## `teams`
+| column name   | data type | details                            |
+|---------------|-----------|------------------------------------|
+| `id`          | integer   | not null, primary_key              |
+| `name`        | string    | not null                           |
+| `sport`       | string    | not null                           |
+| `city_id`     | integer   | not null, indexed, foreign_key     |
+| `state_id`    | integer   | not null, indexed, foreign_key     |
+| `created_at`  | datetime  | not null                           |
+| `updated_at`  | datetime  | not null                           |
 * index on `city_id`
 * index on `state_id`
 
-## Tickets
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary_key |
-| `owner_id`    | integer   | not null, indexed     |
-| `venue_id`    | integer   | not null, indexed     |
-| `event_id`    | integer   | not null, indexed     |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+## `tickets`
+| column name   | data type | details                            |
+|---------------|-----------|------------------------------------|
+| `id`          | integer   | not null, primary_key              |
+| `owner_id`    | integer   | not null, indexed, foreign_key     |
+| `venue_id`    | integer   | not null, indexed, foreign_key     |
+| `event_id`    | integer   | not null, indexed, foreign_key     |
+| `created_at`  | datetime  | not null                           |
+| `updated_at`  | datetime  | not null                           |
 * index on `owner_id`
 * index on `venue_id`
 * index on `event_id`
