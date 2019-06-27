@@ -22,6 +22,9 @@
 | `state_id`    | integer   | not null, indexed, foreign_key     |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
+* `team_id` references `teams`
+* `city_id` references `cities`
+* `state_id` references `states`
 * index on `date`
 * index on `team_id`
 * index on `city_id`
@@ -36,6 +39,8 @@
 | `state_id`    | integer   | not null, indexed, foreign_key     |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
+* `city_id` references `cities`
+* `state_id` references `states`
 * index on `city_id`
 * index on `state_id`
 
@@ -47,6 +52,7 @@
 | `state_id`    | integer   | not null, indexed, foreign_key     |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
+* `state_id` references `states`
 * index on `state_id`
 
 ## `states`
@@ -67,6 +73,8 @@
 | `state_id`    | integer   | not null, indexed, foreign_key     |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
+* `city_id` references `cities`
+* `state_id` references `states`
 * index on `city_id`
 * index on `state_id`
 
@@ -79,6 +87,9 @@
 | `event_id`    | integer   | not null, indexed, foreign_key     |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
+* `owner_id` references `users`
+* `venue_id` references `venues`
+* `event_id` references `events`
 * index on `owner_id`
 * index on `venue_id`
 * index on `event_id`
