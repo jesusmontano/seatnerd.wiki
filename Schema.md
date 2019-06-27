@@ -8,6 +8,9 @@
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
+* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `session_token, unique: true`
 
 ## Events
 | column name | data type | details               |
@@ -19,6 +22,10 @@
 | state_id    | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+* index on `date`
+* index on `team_id`
+* index on `city_id`
+* index on `state_id`
 
 ## Venues
 | column name | data type | details               |
@@ -29,6 +36,8 @@
 | state_id    | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+* index on `city_id`
+* index on `state_id`
 
 ## Cities
 | column name | data type | details               |
@@ -38,6 +47,7 @@
 | state_id    | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+* index on `state_id`
 
 ## States
 | column name | data type | details               |
@@ -57,6 +67,8 @@
 | state_id    | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+* index on `city_id`
+* index on `state_id`
 
 ## Tickets
 | column name | data type | details               |
@@ -67,3 +79,6 @@
 | event_id    | integer   | not null, indexed     |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+* index on `owner_id`
+* index on `venue_id`
+* index on `event_id`
