@@ -8,7 +8,7 @@
 ## 4. Search
 * Users can search for events by team, event, city, or state
 ## 5. Bookmark favorites
-* Logged-in users can bookmark and unbookmark events
+* Logged in users can bookmark and unbookmark events
 ## 6. Categories
 * Users can view events by sport and by team
 ## 7. Production README
