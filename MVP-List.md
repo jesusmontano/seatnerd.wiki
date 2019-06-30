@@ -3,8 +3,7 @@
 * Users can sign up, sign in, and log out
 * Users can use a demo login to the site
 * Users can't use certain features without logging in (purchasing tickets, selling tickets, and bookmarking events)
-## 3. Events
-* All users can see events
+## 3. Marketplace
 * Logged in users can purchase and sell tickets for events
 ## 4. Search
 * Users can search for events by team, event, city, or state
