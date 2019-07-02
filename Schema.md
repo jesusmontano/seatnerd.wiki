@@ -19,7 +19,7 @@
 | `date`        | date      | not null, indexed                  |
 | `home_team_id`| integer   | not null, indexed, foreign_key     |
 | `away_team_id`| integer   | not null, indexed, foreign_key     |
-| `venue_id     | integer   | not null, indexed, foreign_key     |
+| `venue_id`    | integer   | not null, indexed, foreign_key     |
 | `sport`       | string    | not null, indexed, foreign_key     |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
