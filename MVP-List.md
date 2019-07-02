@@ -6,9 +6,10 @@
 ## 3. Marketplace (07/06/2019)
 * Logged in users can purchase and sell tickets for events
 ## 4. Search (07/08/2019)
-* Users can search for events by team, event, city, or state
+* Users can search for events by team or event
 ## 5. Bookmark favorites (07/10/2019)
 * Logged in users can bookmark and unbookmark events
+* Logged in users can update or delete events from their 'cart'
 ## 6. Categories (07/10/2019)
 * Users can view events by sport and by team
 ## 7. Production README (07/12/2019)
