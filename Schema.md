@@ -2,7 +2,7 @@
 | column name      | data type | details                   |
 |------------------|-----------|---------------------------|
 | `id`             | integer   | not null, primary_key     |
-| `username`       | string    | not null, primary_key     |
+| `username`       | string    | not null, unique          |
 | `email`          | string    | not null, indexed, unique |
 | `password_digest`| string    | not null                  |
 | `session_token`  | string    | not null, indexed, unique |
@@ -17,66 +17,38 @@
 |---------------|-----------|------------------------------------|
 | `id`          | integer   | not null, primary_key              |
 | `date`        | date      | not null, indexed                  |
-| `team_id`     | integer   | not null, indexed, foreign_key     |
-| `city_id`     | integer   | not null, indexed, foreign_key     |
-| `state_id`    | integer   | not null, indexed, foreign_key     |
+| `home_team_id`| integer   | not null, indexed, foreign_key     |
+| `away_team_id`| integer   | not null, indexed, foreign_key     |
+| `venue_id     | integer   | not null, indexed, foreign_key     |
+| `sport`       | string    | not null, indexed, foreign_key     |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
-* `team_id` references `teams`
-* `city_id` references `cities`
-* `state_id` references `states`
+* `home_team_id` references `teams`
+* `away_team_id` references `teams`
+* `venue_id` references `venues`
 * index on `date`
-* index on `team_id`
-* index on `city_id`
-* index on `state_id`
+* index on `home_team_id`
+* index on `away_team_id`
+* index on `venue_id`
 
 ## `venues`
 | column name   | data type | details                            |
 |---------------|-----------|------------------------------------|
 | `id`          | integer   | not null, primary_key              | 
 | `name`        | string    | not null                           |
-| `city_id`     | integer   | not null, indexed, foreign_key     |
-| `state_id`    | integer   | not null, indexed, foreign_key     |
+| `city`        | string    | not null, indexed, foreign_key     |
+| `state`       | integer   | not null, indexed, foreign_key     |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
-* `city_id` references `cities`
-* `state_id` references `states`
-* index on `city_id`
-* index on `state_id`
-
-## `cities`
-| column name   | data type | details                            |
-|---------------|-----------|------------------------------------|
-| `id`          | integer   | not null, primary_key              |
-| `name`        | string    | not null                           |
-| `state_id`    | integer   | not null, indexed, foreign_key     |
-| `created_at`  | datetime  | not null                           |
-| `updated_at`  | datetime  | not null                           |
-* `state_id` references `states`
-* index on `state_id`
-
-## `states`
-| column name   | data type | details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary_key |
-| `name`        | string    | not null              |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
 
 ## `teams`
 | column name   | data type | details                            |
 |---------------|-----------|------------------------------------|
 | `id`          | integer   | not null, primary_key              |
 | `name`        | string    | not null                           |
-| `sport`       | string    | not null                           |
-| `city_id`     | integer   | not null, indexed, foreign_key     |
-| `state_id`    | integer   | not null, indexed, foreign_key     |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
-* `city_id` references `cities`
-* `state_id` references `states`
-* index on `city_id`
-* index on `state_id`
+
 
 ## `tickets`
 | column name   | data type | details                            |
@@ -85,6 +57,9 @@
 | `owner_id`    | integer   | not null, indexed, foreign_key     |
 | `venue_id`    | integer   | not null, indexed, foreign_key     |
 | `event_id`    | integer   | not null, indexed, foreign_key     |
+| `price`       | float     | not null                           |
+| `row`         | integer   | not null                           |
+| `section`     | integer   | not null                           |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
 * `owner_id` references `users`
