@@ -20,7 +20,7 @@
 | `home_team_id`| integer   | not null, indexed, foreign_key     |
 | `away_team_id`| integer   | not null, indexed, foreign_key     |
 | `venue_id`    | integer   | not null, indexed, foreign_key     |
-| `sport`       | string    | not null, indexed, foreign_key     |
+| `sport`       | string    | not null                           |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
 * `home_team_id` references `teams`
@@ -36,8 +36,8 @@
 |---------------|-----------|------------------------------------|
 | `id`          | integer   | not null, primary_key              | 
 | `name`        | string    | not null                           |
-| `city`        | string    | not null, indexed, foreign_key     |
-| `state`       | integer   | not null, indexed, foreign_key     |
+| `city`        | string    | not null                           |
+| `state`       | integer   | not null                           |
 | `created_at`  | datetime  | not null                           |
 | `updated_at`  | datetime  | not null                           |
 
