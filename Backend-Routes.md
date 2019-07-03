@@ -13,7 +13,7 @@
 * `GET /api/teams` - Returns all teams
 * `GET /api/teams/:id` - Returns a particular team's information
 ### `tickets`
-* `PATCH /api/tickets/:ticket_id` - Returns a particular ticket's information
+* `GET /api/tickets/:ticket_id` - Returns a particular ticket's information
 ### `session`
 * `POST /api/session` - Log in
 * `DELETE /api/session` - Log out
