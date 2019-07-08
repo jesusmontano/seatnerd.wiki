@@ -11,5 +11,5 @@
 * Logged in users can bookmark and unbookmark events
 * Logged in users can update or delete events from their 'cart'
 ## 6. Categories (07/10/2019)
-* Users can view events by sport and by team
+* Users can view events by venue and by team
 ## 7. Production README (07/12/2019)
