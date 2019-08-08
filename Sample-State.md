@@ -68,9 +68,18 @@
         },
     }
     errors: {
-        login: ["Incorrect username/password combination"],
+        session: [],
     },
     session: {
-        currentUserId: 1,
-    }
+        id: 1,
+    },
+    ui: {
+        modal: null,
+    },
+    results: {
+        0: {
+            id: 1,
+            name: 'Los Angeles Lakers'
+        },
+    },
 }
