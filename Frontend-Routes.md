@@ -1,8 +1,14 @@
 ## Frontend Routes
 * `/`
-* `/users/:user_id`
-* `/venues/:venue_id` 
-* `/teams/:team_id`
-* `/tickets`
+* `/login`
+* `/signup`
+* `/events`
+* `/teams`
+* `/venues`
+* `/teams/:teamId`
+* `/venues/:venueId`
+* `/events/:eventId/tickets`
 * `/sell`
-* `/checkout`
+* `/account`
+* `/ticket/editprice/:ticketId`
+* `/checkout/:ticketId`
