@@ -2,19 +2,24 @@
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `POST /api/users` - Sign up
+* `POST /api/users` 
 ### `events`
-* `GET /api/events` - Returns all events
-* `GET /api/events/:id` - Returns a particular event's information
+* `GET /api/events`
+* `GET /api/events/:id` 
 ### `teams`
-* `GET /api/teams` - Returns all teams
-* `GET /api/teams/:id` - Returns a particular team's information
+* `GET /api/teams` 
+* `GET /api/teams/:id` 
 ### `venues`
-* `GET /api/venues` - Returns all venues
-* `GET /api/venues/:id` - Returns a particular venue's information
+* `GET /api/venues`
+* `GET /api/venues/:id` 
 ### `tickets`
-* `GET /api/tickets/:ticket_id` - Returns a particular ticket's information
+* `GET /api/tickets` 
+* `POST /api/tickets` 
+* `GET /api/tickets/:id` 
+* `PATCH /api/tickets/:id`
+* `PUT /api/tickets/:id` 
+* `DELETE /api/tickets/:id` 
 ### `session`
-* `POST /api/session` - Log in
-* `DELETE /api/session` - Log out
-* `GET /api/session` - Session information
+* `POST /api/session` 
+* `DELETE /api/session` 
+* `GET /api/session`
