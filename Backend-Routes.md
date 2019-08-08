@@ -2,7 +2,6 @@
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
-* `GET /api/users/:id` - Returns the user's information
 * `POST /api/users` - Sign up
 ### `events`
 * `GET /api/events` - Returns all events
@@ -17,3 +16,4 @@
 ### `session`
 * `POST /api/session` - Log in
 * `DELETE /api/session` - Log out
+* `GET /api/session` - Session information
