@@ -80,6 +80,6 @@
         0: {
             id: 1,
             name: 'Los Angeles Lakers'
-        },
-    },
+        }
+    }
 }
