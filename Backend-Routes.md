@@ -23,3 +23,5 @@
 * `POST /api/session` 
 * `DELETE /api/session` 
 * `GET /api/session`
+### `search`
+* `GET /api/search` 
